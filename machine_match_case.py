@@ -1,3 +1,4 @@
+# match-case문 이용한 군장점 관리 프로세스.
 military_item = []
 
 while True:
