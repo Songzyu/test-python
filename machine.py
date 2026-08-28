@@ -1,3 +1,4 @@
+# 조건문 if-elif-else 문 이용한 자판기 관리 프로그램
 machines = []
 
 while True:
