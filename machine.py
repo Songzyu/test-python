@@ -30,7 +30,8 @@ while True:
 
         for i in range(len(machines)):
             print(f"자판기 품목 : {machines[i][0]}이고, 가격 : {machines[i][1]}원")
-            print("정상적으로 조회되었습니다.")
+
+        print("정상적으로 조회되었습니다.")
     elif cmd == 3:
         print("자판기 품목 및 가격 삭제 화면입니다.")
 
